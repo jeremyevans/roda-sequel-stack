@@ -43,6 +43,9 @@ class App < Roda
   plugin :typecast_params_sized_integers, :sizes=>[64], :default_size=>64
   plugin :hash_branch_view_subdir
 
+  # Remove if you you need to support file uploads
+  plugin :disallow_multipart_parsing
+
   logger = if ENV['RACK_ENV'] == 'test'
     Class.new{def write(_) end}.new
   else
