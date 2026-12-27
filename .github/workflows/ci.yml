@@ -15,7 +15,7 @@ jobs:
     strategy:
       fail-fast: false
       matrix:
-        ruby: [ 3.3, 3.4, "4.0", jruby-10.0, jruby-10.1 ]
+        ruby: [ 3.4, "4.0", 4.1, jruby-10.0, jruby-10.1 ]
     name: ${{ matrix.ruby }}
     env:
       BUNDLE_GEMFILE: .ci.gemfile
